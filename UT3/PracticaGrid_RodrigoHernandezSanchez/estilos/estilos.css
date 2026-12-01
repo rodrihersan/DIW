@@ -1,0 +1,28 @@
+:root {
+    --color-principal: #1d3557; 
+    --color-secundario: #457b9d;
+    --color-fondo: #f1f1f1;
+    --color-blanco: #ffffff;
+    --color-texto: #333333;
+
+    --espaciado: 1rem;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+
+    display: grid;
+    grid-template-areas:
+        "header"
+        "filtros"
+        "principal"
+        "footer";
+
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+
+    min-height: 100vh;
+}
