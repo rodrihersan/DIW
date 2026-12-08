@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Auto - Motor</title>
-    <link rel="stylesheet" href="../estilos/estilos.css">
+    <link rel="stylesheet" href="../estilos/style.css">
 </head>
 <body>
 
@@ -27,20 +27,50 @@
         <fieldset>
             <legend>Marca</legend>
             <ul>
-                <li><input type="checkbox" id="audi"> <label for="audi">Audi</label></li>
-                <li><input type="checkbox" id="cupra"> <label for="cupra">Cupra</label></li>
-                <li><input type="checkbox" id="hyundai"> <label for="hyundai">Hyundai</label></li>
-                <li><input type="checkbox" id="toyota"> <label for="toyota">Toyota</label></li>
-                <li><input type="checkbox" id="volkswagen"> <label for="volkswagen">Volkswagen</label></li>
+                <li>
+                    <input type="checkbox" id="audi"> 
+                    <label for="audi">Audi</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="cupra"> 
+                    <label for="cupra">Cupra</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="hyundai"> 
+                    <label for="hyundai">Hyundai</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="toyota"> 
+                    <label for="toyota">Toyota</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="volkswagen"> 
+                    <label for="volkswagen">Volkswagen</label>
+                </li>
             </ul>
         </fieldset>
 
         <fieldset>
             <legend>Combustible</legend>
             <ul>
-                <li><input type="checkbox" id="electrico"> <label for="electrico">Eléctrico</label></li>
-                <li><input type="checkbox" id="hibrido"> <label for="hibrido">Híbrido</label></li>
-                <li><input type="checkbox" id="gasolina"> <label for="gasolina">Gasolina</label></li>
+                <li>
+                    <input type="checkbox" id="electrico"> 
+                    <label for="electrico">Eléctrico</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="hibrido"> 
+                    <label for="hibrido">Híbrido</label>
+                </li>
+
+                <li>
+                    <input type="checkbox" id="gasolina"> 
+                    <label for="gasolina">Gasolina</label>
+                </li>
             </ul>
         </fieldset>
 
@@ -52,81 +82,101 @@
         <section id="catalogo">
             <h2>Catálogo</h2>
 
-            <article class="coche destacado">
-                <img src="../img/cupraborn.webp" alt="Cupra Born">
-                <div>
-                    <h3>Cupra Born</h3>
-                    <p>38.900 €</p>
-                    <button type="button">Ver ficha</button>
-                </div>
-            </article>
+            <div class="lista-coches">
+                <article class="coche destacado">
+                    <img src="../img/cupraborn.webp" alt="Cupra Born">
+                    <div class="contenido-coche">
+                        <h3>Cupra Born</h3>
+                        <p>38.900 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/rav4.jpg" alt="Toyota Yaris Hybrid">
-                <h3>Toyota Yaris Hybrid</h3>
-                <p>22.400 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
+                <article class="coche">
+                    <img src="../img/rav4.jpg" alt="Toyota Yaris Hybrid">
+                    <div class="contenido-coche">
+                        <h3>Toyota Yaris Hybrid</h3>
+                        <p>22.400 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/coche3.avif" alt="Hyundai Tucson">
-                <h3>Hyundai Tucson</h3>
-                <p>30.825 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
+                <article class="coche">
+                    <img src="../img/coche3.avif" alt="Hyundai Tucson">
+                    <div class="contenido-coche">
+                        <h3>Hyundai Tucson</h3>
+                        <p>30.825 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/coche4.jpg" alt="Audi A3 Sportback">
-                <h3>Audi A3 Sportback</h3>
-                <p>33.500 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
+                <article class="coche">
+                    <img src="../img/coche4.jpg" alt="Audi A3 Sportback">
+                    <div class="contenido-coche">
+                        <h3>Audi A3 Sportback</h3>
+                        <p>33.500 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/coche5.jpg" alt="Volkswagen Golf">
-                <h3>Volkswagen Golf</h3>
-                <p>28.900 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
+                <article class="coche">
+                    <img src="../img/coche5.jpg" alt="Volkswagen Golf">
+                    <div class="contenido-coche">
+                        <h3>Volkswagen Golf</h3>
+                        <p>28.900 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/coche6.jpg" alt="Cupra Formentor">
-                <h3>Cupra Formentor</h3>
-                <p>34.100 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
+                <article class="coche">
+                    <img src="../img/coche6.jpg" alt="Cupra Formentor">
+                    <div class="contenido-coche">
+                        <h3>Cupra Formentor</h3>
+                        <p>34.100 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/coche7.jpeg" alt="Hyundai IONIQ 5">
-                <h3>Hyundai IONIQ 5</h3>
-                <p>48.520 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
+                <article class="coche">
+                    <img src="../img/coche7.jpeg" alt="Hyundai IONIQ 5">
+                    <div class="contenido-coche">
+                        <h3>Hyundai IONIQ 5</h3>
+                        <p>48.520 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/coche8.jpg" alt="Toyota RAV4 Hybrid">
-                <h3>Toyota RAV4 Hybrid</h3>
-                <p>40.100 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
+                <article class="coche">
+                    <img src="../img/coche8.jpg" alt="Toyota RAV4 Hybrid">
+                    <div class="contenido-coche">
+                        <h3>Toyota RAV4 Hybrid</h3>
+                        <p>40.100 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
 
-            <article class="coche">
-                <img src="../img/coche9.jpg" alt="Audi Q3">
-                <h3>Audi Q3</h3>
-                <p>42.800 €</p>
-                <button type="button">Ver ficha</button>
-            </article>
-
+                <article class="coche">
+                    <img src="../img/coche9.jpg" alt="Audi Q3">
+                    <div class="contenido-coche">
+                        <h3>Audi Q3</h3>
+                        <p>42.800 €</p>
+                        <button type="button">Ver ficha</button>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <section id="galeria">
             <h2>Galería</h2>
-            <img src="../img/coche10.jpg" alt="Imagen de coche 1">
-            <img src="../img/coche11.jpg" alt="Imagen de coche 2">
-            <img src="../img/coche12.jpg" alt="Imagen de coche 3">
-            <img src="../img/coche7.jpeg" alt="Imagen de coche 4">
-            <img src="../img/coche5.jpg" alt="Imagen de coche 5">
-            <img src="../img/coche3.avif" alt="Imagen de coche 6">
+
+            <div class="imagenes-galeria">
+                <img class="imagen-grande" src="../img/coche10.jpg" alt="Imagen de coche 1">
+                <img src="../img/coche11.jpg" alt="Imagen de coche 2">
+                <img src="../img/coche12.jpg" alt="Imagen de coche 3">
+                <img class="imagen-ancha" src="../img/coche7.jpeg" alt="Imagen de coche 4">
+                <img class="imagen-ancha" src="../img/coche5.jpg" alt="Imagen de coche 5">
+                <img class="imagen-ancha" src="../img/coche3.avif" alt="Imagen de coche 6">
+            </div>
         </section>
 
         <section id="fichaTecnica">
