@@ -8,12 +8,10 @@
     --color-footer: #0c2345;
     --color-borde: #dddddd;
 
-    --espacio-pequeno: 0.5rem;
+    --espacio-pequeño: 0.5rem;
     --espacio-medio: 1rem;
     --espacio-grande: 1.5rem;
     --espacio-seccion: 2rem;
-
-    --radio: 0.5rem;
 }
 
 /* 2. GENERALES */
@@ -47,7 +45,7 @@ header {
     display: grid;
     grid-template-columns: 1fr;
     justify-items: center;
-    gap: var(--espacio-pequeno);
+    gap: var(--espacio-pequeño);
 }
 
 header h1 {
@@ -73,10 +71,6 @@ nav a {
     font-size: 1rem;
 }
 
-nav a:hover {
-    text-decoration: underline;
-}
-
 /* 4. ASIDE */
 aside {
     grid-area: filtros;
@@ -89,7 +83,7 @@ aside {
 }
 
 aside h2 {
-    grid-column: 1 / -1;
+    grid-column: span 2;
     margin: 0;
 }
 
@@ -102,12 +96,12 @@ aside ul {
 aside fieldset {
     min-width: 0;
     border: 1px solid var(--color-borde);
-    border-radius: var(--radio);
+    border-radius: 0.5rem;
     background-color: var(--color-blanco);
 }
 
 aside button {
-    grid-column: 1 / -1;
+    grid-column: span 2;
 }
 
 /* 5. MAIN Y SECCIONES */
@@ -134,7 +128,7 @@ section {
 
 .coche {
     background-color: var(--color-blanco);
-    border-radius: var(--radio);
+    border-radius: 0.5rem;
 
     display: grid;
     grid-template-columns: 1fr;
@@ -144,6 +138,7 @@ section {
 .coche img {
     width: 100%;
     height: 10rem;
+    object-fit: cover; /*Imagen sin perder las proporciones*/
 }
 
 .contenido-coche {
@@ -151,7 +146,7 @@ section {
 
     display: grid;
     grid-template-rows: auto 1fr auto;
-    gap: var(--espacio-pequeno);
+    gap: var(--espacio-pequeño);
 }
 
 .contenido-coche h3 {
@@ -172,15 +167,15 @@ section {
 .imagenes-galeria {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-auto-rows: 5rem;
-    gap: var(--espacio-pequeno);
+    grid-template-rows: 5rem 5rem 5rem;
+    gap: var(--espacio-pequeño);
 }
 
 .imagenes-galeria img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    border-radius: var(--radio);
+    object-fit: cover; 
+    border-radius: 0.5rem;
 }
 
 .imagen-grande {
@@ -196,14 +191,14 @@ section {
 #fichaTecnica {
     display: grid;
     grid-template-columns: 1fr;
-    gap: var(--espacio-pequeno);
+    gap: var(--espacio-pequeño);
 }
 
 .dato {
     display: grid;
     grid-template-columns: 1fr 2fr;
-    gap: var(--espacio-pequeno);
-    padding: var(--espacio-pequeno);
+    gap: var(--espacio-pequeño);
+    padding: var(--espacio-pequeño);
 
     background-color: var(--color-blanco);
     border-bottom: 1px solid var(--color-borde);
@@ -217,20 +212,20 @@ section {
     padding: var(--espacio-medio);
 
     background-color: var(--color-blanco);
-    border-radius: var(--radio);
+    border-radius: 0.5rem;
 }
 
 .campo {
     display: grid;
-    gap: var(--espacio-pequeno);
+    gap: var(--espacio-pequeño);
 }
 
 .campo input,
 .campo textarea {
     width: 100%;
-    padding: var(--espacio-pequeno);
+    padding: var(--espacio-pequeño);
     border: 1px solid var(--color-borde);
-    border-radius: var(--radio);
+    border-radius: 0.5rem;
 }
 
 #solicitaInformacion button {
@@ -239,9 +234,9 @@ section {
 
 /* 10. BOTONES */
 button {
-    padding: var(--espacio-pequeno) var(--espacio-medio);
+    padding: var(--espacio-pequeño) var(--espacio-medio);
     border: none;
-    border-radius: var(--radio);
+    border-radius: 0.5rem;
 
     background-color: var(--color-secundario);
     color: var(--color-blanco);
@@ -274,6 +269,10 @@ footer ul {
     padding: 0;
 }
 
+footer li {
+    padding: var(--espacio-pequeño);
+}
+
 footer a {
     color: var(--color-blanco);
     text-decoration: none;
@@ -297,6 +296,7 @@ footer a {
 /* 13. 768px */
 @media screen and (min-width: 768px) {
     .coche.destacado {
+        /*Le asignamos a la img grande 2colum y 2 fil*/
         grid-column: span 2;
         grid-row: span 2;
     }
@@ -306,8 +306,8 @@ footer a {
     }
 
     .imagenes-galeria {
-        grid-template-columns: repeat(4, 1fr);
-        grid-auto-rows: 8rem;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 8rem 8rem;
     }
 
     footer {
@@ -324,13 +324,13 @@ footer a {
             "header header"
             "filtros principal"
             "footer footer";
-}
+    }
 
     header {
         grid-template-columns: 1fr 1fr;
         justify-items: stretch;
         align-items: center;
-}
+    }
 
     header h1 {
         text-align: left;
@@ -338,17 +338,25 @@ footer a {
 
     nav ul {
         justify-content: end;
-}
+    }
 
     aside {
         align-content: start;
         grid-template-columns: 1fr;
     }
 
+    aside h2 {
+        grid-column: span 1;
+    }
+
+    aside button {
+        grid-column: span 1;
+    }
+
     main {
-    width: 100%;
-    max-width: 100rem;
-    justify-self: center;
-    padding: var(--espacio-grande);
-}
+        width: 100%;
+        max-width: 100rem;
+        justify-self: center;
+        padding: var(--espacio-grande);
+    }
 }
