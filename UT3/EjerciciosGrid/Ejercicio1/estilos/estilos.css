@@ -1,5 +1,7 @@
 * {
     box-sizing: border-box;
+    object-fit: cover;
+
 }
 
 body {
@@ -21,6 +23,7 @@ body {
     border: 1px solid gray;
     border-radius: 10px;
     text-align: center;
+    background-color: white;
 }
 
 .card button{
@@ -35,5 +38,7 @@ body {
 }
 
 .card img {
-    margin: 0 auto;
+    border-radius: 10px;
+    height: auto;
+    margin: auto auto;
 }
