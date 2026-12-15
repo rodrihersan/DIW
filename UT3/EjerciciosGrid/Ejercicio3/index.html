@@ -8,42 +8,69 @@
 </head>
 <body>
     <div class="contenedorForm">
-        <form action="">
-            <h1>FORMULARIO DE INSCRIPCIÓN</h1><br>
-            <label for="nombre">Nombre</label><br>
-            <input type="text" name="nombre" id="nombre">
+        <h1>FORMULARIO DE INSCRIPCIÓN</h1>
 
-            <label for="apellidos">Apellidos</label><br>
-            <input type="text" name="apellidos" id="apellidos"><br>
+        <form class="form" action="">
 
-            <label for="email">email</label><br>
-            <input type="email" name="email" id="email"><br>
+            <div class="campo_nombre">
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre">
+            </div>
 
-            <label for="telefono">telefono</label><br>
-            <input type="number" name="telefono" id="telefono"><br>
+            <div class="campo_apellidos">
+                <label for="apellidos">Apellidos</label>
+                <input type="text" name="apellidos" id="apellidos">
+            </div>
 
-            <label for="ciudad">Ciudad</label><br>
-            <select name="ciudad" id="ciudad"><br>
-                <option value="sala">salamanca</option>
-                <option value="madrid">madrid</option>
-                <option value="sevilla">Sevilla</option>
-            </select><br>
+            <div class="campo_email">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email">
+            </div>
 
-            <label for="pais">Pais</label><br>
-            <select name="pais" id="pais"><br>
-                <option value="españa">españa</option>
-                <option value="francia">francia</option>
-                <option value="portugal">Portugal</option>
-            </select><br>
+            <div class="campo_telefono">
+                <label for="telefono">Teléfono</label>
+                <input type="number" name="telefono" id="telefono">
+            </div>
 
-            <label for="fechaNacimiento">Fecha de nacimiento</label><br>
-            <input type="date" name="fechaNacimiento" id="fechaNacimiento"><br>
+            <div class="campo_direccion">
+                <label for="direccion">Dirección</label>
+                <input type="text" name="direccion" id="direccion">
+            </div>
 
-            <label for="comentarios">Comentarios</label><br>
-            <textarea name="texto" id="comentarios" rows="4" cols="40">Escriba algo aqui...</textarea><br>
+            <div class="campo_ciudad">
+                <label for="ciudad">Ciudad</label>
+                <select name="ciudad" id="ciudad">
+                    <option value="sala">Salamanca</option>
+                    <option value="madrid">Madrid</option>
+                    <option value="sevilla">Sevilla</option>
+                </select>
+            </div>
 
-            <input type="checkbox" name="terminosCondiciones" id="terminosCondiciones">
-            <label for="terminosCondiciones">Acepto los terminos y condiciones</label>
+            <div class="campo_pais">
+                <label for="pais">País</label>
+                <select name="pais" id="pais">
+                    <option value="españa">España</option>
+                    <option value="francia">Francia</option>
+                    <option value="portugal">Portugal</option>
+                </select>
+            </div>
+
+            <div class="campo_fechaNacimiento">
+                <label for="fechaNacimiento">Fecha de nacimiento</label>
+                <input type="date" name="fechaNacimiento" id="fechaNacimiento">
+            </div>
+
+            <div class="campo_comentarios">
+                <label for="comentarios">Comentarios</label>
+                <textarea name="comentarios" id="comentarios" rows="4" placeholder="Escribe tus comentarios aquí..."></textarea>
+            </div>
+
+            <div class="campo_terminosCondiciones">
+                <input type="checkbox" name="terminosCondiciones" id="terminosCondiciones">
+                <label for="terminosCondiciones">Acepto los términos y condiciones</label>
+            </div>
+
+            <button class="boton" id="boton">Enviar</button>
 
         </form>
     </div>

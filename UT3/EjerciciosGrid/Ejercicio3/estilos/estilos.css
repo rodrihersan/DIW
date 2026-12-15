@@ -3,9 +3,104 @@ margin: 0;
 padding: 0;
 font-family: Arial, Helvetica, sans-serif;
 }
-
 .contenedorForm{
-    width: 60%;
+width: 60%;
     background-color: aqua;
     margin: 0 auto;
+}
+
+.form {
+    display: grid;
+    grid-template-areas:
+        "nombre apellidos"
+        "email telefono"
+        "direccion direccion"
+        "ciudad pais"
+        "fechaNacimiento fechaNacimiento"
+        "comentarios comentarios"
+        "terminosCondiciones terminosCondiciones"
+        "boton boton";
+
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form > div {
+    display: grid;
+}
+
+.contenedorForm > h1 {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.campo_nombre{
+    grid-area: nombre;
+}
+
+.campo_apellidos{
+    grid-area: apellidos;
+}
+
+.campo_email{
+grid-area: email;
+}
+
+.campo_telefono{
+grid-area: telefono;
+}
+
+.campo_direccion{
+grid-area: direccion;
+grid-column: span 2;
+}
+
+.campo_ciudad{
+grid-area: ciudad;
+}
+
+.campo_pais{
+    grid-area: pais;
+}
+
+.campo_fechaNacimiento{
+    grid-area: fechaNacimiento;
+}
+
+.campo_comentarios{
+grid-area: comentarios;
+
+}
+
+.campo_terminosCondiciones{
+    grid-area: terminosCondiciones;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+
+.boton{
+    grid-area: boton;
+}
+
+@media (max-width: 600px) {
+    .form{
+        display: grid;
+        grid-template-areas:
+            "nombre"
+            "apellidos"
+            "email"
+            "telefono"
+            "direccion"
+            "ciudad"
+            "pais"
+            "fechaNacimiento"
+            "comentarios"
+            "terminosCondiciones"
+            "boton";
+        grid-template-columns: 1fr;
+    }
+
+
 }

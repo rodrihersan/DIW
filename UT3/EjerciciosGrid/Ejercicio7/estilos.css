@@ -1,0 +1,159 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 900;
+}
+
+img {
+    max-width: 100%;
+}
+
+.contenedor {
+    max-width: 1200px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+.header {
+    padding-top: 3rem;
+}
+
+/* MENÚ */
+.navegacion {
+    background-color: black;
+    margin: 3rem 0;
+}
+
+.navegacion nav {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.navegacion a {
+    padding: 1rem;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.navegacion a:hover {
+    background-color: #c9c84a;
+    color: black;
+}
+
+.slider img {
+    width: 100%;
+}
+
+/* CONTENIDO */
+.contenido-principal {
+    display: grid;
+    grid-template-areas:
+        "titulo  titulo titulo"
+        "info    texto  ."
+        ".       texto  imagen1"
+        "imagen2 texto  .";
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 2rem;
+}
+
+.titulo      { grid-area: titulo; text-align: center; }
+.entrada     { grid-area: texto; }
+.informacion { grid-area: info; }
+.imagen1     { grid-area: imagen1; }
+.imagen2     { grid-area: imagen2; }
+
+.entrada p {
+    text-align: justify;
+}
+
+.informacion {
+    background-color: #c9c84a;
+    color: white;
+    font-size: 1.4rem;
+}
+
+.informacion p {
+    margin: 0 0 .5rem 0;
+    padding: 1rem;
+    text-align: center;
+}
+
+.imagen1,
+.imagen2 {
+    text-align: center;
+}
+
+blockquote {
+    font-size: 1.4rem;
+    text-align: center;
+    font-style: italic;
+    color: #525252;
+}
+
+/* PIE */
+.footer {
+    background-color: #c9c84a;
+    padding-top: 3rem;
+    text-align: center;
+}
+
+.footer .contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 2rem;
+}
+
+.menu {
+    display: grid;
+    gap: .5rem;
+}
+
+.footer a {
+    color: #525252;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.copyright {
+    color: white;
+    background-color: #282828;
+    margin: 3rem 0 0 0;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* MÓVIL */
+@media (max-width: 768px) {
+    .navegacion nav {
+        grid-template-columns: 1fr;
+    }
+
+    .contenido-principal {
+        grid-template-areas:
+            "titulo"
+            "texto"
+            "info"
+            "imagen1"
+            "imagen2";
+        grid-template-columns: 1fr;
+    }
+
+    .footer .contenedor {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
